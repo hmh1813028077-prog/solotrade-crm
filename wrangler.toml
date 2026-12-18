@@ -1,0 +1,10 @@
+name = "solotrade-crm"
+compatibility_date = "2025-02-01"
+pages_build_output_dir = "dist"
+
+# 请将下方 database_id 替换为你在 Cloudflare D1 控制台创建的真实数据库 ID
+# （若仅通过 Cloudflare Pages 控制台手动绑定变量 DB，也可忽略本地 ID）
+[[d1_databases]]
+binding = "DB"
+database_name = "solotrade_db"
+database_id = "YOUR_D1_DATABASE_ID"
