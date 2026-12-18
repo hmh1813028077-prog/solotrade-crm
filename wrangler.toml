@@ -7,4 +7,4 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "solotrade_db"
-database_id = "YOUR_D1_DATABASE_ID"
+database_id = "710e26a0-caae-4abe-8c87-542c716baf03"
